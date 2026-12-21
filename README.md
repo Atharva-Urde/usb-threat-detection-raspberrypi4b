@@ -170,7 +170,7 @@ python3 usb_guard_oled.py
 If the USB drive isn't scanned due to mount permission issues, run with `sudo`:
 
 ```bash
-sudo /home/ksp/usb-oled-monitor/.venv/bin/python3 usb_guard_oled.py
+sudo /home/atharva/usb-oled-monitor/.venv/bin/python3 usb_guard_oled.py
 ```
 
 ### OLED Driver Selection
@@ -228,7 +228,7 @@ crontab -e
 
 Add:
 ```
-@reboot /home/ksp/usb-oled-monitor/.venv/bin/python3 /home/ksp/usb-oled-monitor/usb_guard_oled.py
+@reboot /home/atharva/usb-oled-monitor/.venv/bin/python3 /home/atharva/usb-oled-monitor/usb_guard_oled.py
 ```
 
 ### Option B — systemd service (recommended)
@@ -248,8 +248,8 @@ After=multi-user.target
 [Service]
 Type=simple
 User=ksp
-WorkingDirectory=/home/ksp/usb-oled-monitor
-ExecStart=/home/ksp/usb-oled-monitor/.venv/bin/python3 /home/ksp/usb-oled-monitor/usb_guard_oled.py
+WorkingDirectory=/home/atharva/usb-oled-monitor
+ExecStart=/home/atharva/usb-oled-monitor/.venv/bin/python3 /home/atharva/usb-oled-monitor/usb_guard_oled.py
 Restart=always
 RestartSec=3
 
@@ -295,7 +295,7 @@ The script handles these errors gracefully — USB monitoring continues even if 
 
 Check whether the USB drive is mounted:
 ```bash
-ls /media/ksp/
+ls /media/atharva/
 lsblk
 ```
 
@@ -355,4 +355,4 @@ This project checks suspicious file extensions only. A production-grade endpoint
 
 ---
 
-*Made by Priyanshu Chawda — Raspberry Pi USB security monitoring project.*
+*Made by Atharva Urde— Raspberry Pi USB security monitoring project.*
