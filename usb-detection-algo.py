@@ -572,8 +572,8 @@ def get_mount_from_proc_mounts(devname):
 def parse_udisks_mount_output(output):
     """
     Handles:
-    Device /dev/sda1 is already mounted at `/media/ksp/HP USB20FD'.
-    Mounted /dev/sda1 at /media/ksp/HP USB20FD.
+    Device /dev/sda1 is already mounted at `/media/atharva/HP USB20FD'.
+    Mounted /dev/sda1 at /media/atharva/HP USB20FD.
     """
     patterns = [
         r"mounted at `([^']+)'",
